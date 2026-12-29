@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://gethyc.com/legal/privacy.html">
+<title>Polityka prywatności aplikacji Hyc!</title>
+<meta name="description" content="Jakie dane zbierają aplikacja Hyc! i strona gethyc.com, w jakim celu, komu je przekazujemy i jakie prawa Ci przysługują.">
+<link rel="stylesheet" href="_style.css">
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="../">← Strona główna</a>
+<header>
+  <h1>Polityka prywatności</h1>
+  <div class="meta">Hyc! · Wersja 1.20 · obowiązuje od <strong>29 grudnia 2026 r.</strong></div>
+</header>
+
+<div class="nav"><a href="eula.html">→ Regulamin</a> · <a href="warunki_bezpiecznego_korzystania.html">→ Warunki bezpiecznego korzystania</a></div>
+
+<h2>0. Czego dotyczy ta polityka</h2>
+<p>Polityka obejmuje <strong>aplikację mobilną Hyc!</strong> i <strong>stronę gethyc.com</strong> (łącznie „Usługa”). Poza akapitem niżej i pkt 4.2 opisuje <strong>Aplikację</strong>.</p>
+<p><strong>Strona gethyc.com nie używa ciasteczek</strong> i nie ma formularzy. W pamięci karty przeglądarki zapisuje tylko znacznik, że animacja powitalna już się odtworzyła; znika on po zamknięciu karty. Liczymy na niej odsłony i kliknięcia bez profilowania osób (pkt 4.2). Hosting (GitHub Pages) rejestruje standardowe <strong>logi żądań (adres IP, typ przeglądarki, czas)</strong> dla utrzymania i zabezpieczenia strony.</p>
+<h2>1. Administrator danych</h2>
+<p>Administratorem danych osobowych jest <strong>Józef Kołaczyk, ul. Piątkowska 43/49, 60-645 Poznań</strong>, działający jako osoba fizyczna („Operator”). Kontakt w sprawach danych: <strong>hyc.kontakt@gmail.com</strong>.</p>
+<h2>2. Jakie dane przetwarzamy</h2>
+<h3>2.1. Dane konta</h3>
+<ul>
+  <li>adres e-mail i nazwa wyświetlana (przy logowaniu Google/Apple ustawiamy ją z imienia lub nazwy u dostawcy, jeśli ją przekazuje; możesz ją zmienić w Profilu),</li>
+  <li>identyfikator użytkownika z Firebase Authentication, a przy logowaniu Google/Apple także identyfikator dostawcy,</li>
+  <li>zaakceptowana wersja Regulaminu (numer i data),</li>
+  <li>zapisane i polubione punkty, polubione komentarze i obserwowane punkty (pkt 2.6),</li>
+  <li>skrzynka powiadomień i, przy włączonych powiadomieniach, token instalacji do push (pkt 2.5),</li>
+  <li>propozycje zmian punktów (pkt 2.7),</li>
+  <li>liczniki chroniące przed nadużyciami.</li>
+</ul>
+<p>Haseł Google/Apple nie przechowujemy. Hasło konta e-mail Firebase Authentication przechowuje wyłącznie w postaci skrótu.</p>
+<h3>2.2. Treści użytkownika (UGC)</h3>
+<ul>
+  <li>opisy, komentarze, nazwy i punkty (ze współrzędnymi) z datą i nazwą autora. Nazwa autora jest widoczna publicznie. Po zmianie w Profilu podmieniamy ją także przy wcześniejszych treściach, a przy części starszych może zostać poprzednia (usuniemy ją na prośbę),</li>
+  <li>zdjęcia, także w komentarzach, z datą i nazwą autora. Przed wysłaniem Aplikacja usuwa z nich metadane EXIF, w tym współrzędne.</li>
+</ul>
+<p>Przy tych treściach, przy propozycjach zmian i w znaczniku ostatniej aktywności przy punkcie zapisujemy losowy identyfikator Twojego konta. Poza propozycjami (czytasz je tylko Ty i moderator) dane te są publiczne, więc identyfikator można odczytać technicznie i powiązać treści z jednego konta.</p>
+<p>Dane o punktach (położenie, nazwa, rodzaj, numer telefonu), także dodane lub poprawione przez Ciebie, wchodzą do publicznej bazy na licencji ODbL 1.0, bez nazwy autora i identyfikatora konta. Opisy, komentarze i zdjęcia do niej nie należą (Regulamin pkt 4 i 6). Treści możemy też wykorzystywać w formie zanonimizowanej i zbiorczej, a innym udostępniać wyłącznie zestawienia, z których nie da się zidentyfikować użytkownika.</p>
+<h3>2.3. Lokalizacja</h3>
+<p>Pozycji GPS Aplikacja używa <strong>na urządzeniu</strong>, przy nadanej zgodzie systemowej także przy starcie i po powrocie do niej. Z lokalizacji w tle nie korzysta. Żeby wyznaczyć trasę i wybrać najbliższy punkt po szlaku, wysyłamy Twoją pozycję i współrzędne celu (przy porównaniu kilku punktów także ich współrzędne) do naszego serwera tras (<code>silnik.hycmap.com</code>, Niemcy, przez sieć Cloudflare), a w starszych wersjach Aplikacji do <strong>Seznam.cz a.s. (mapy.cz)</strong>, tylko na czas obliczenia. <strong>Nie przechowujemy Twojej pozycji ani historii tras na naszych serwerach.</strong> Zapisujemy tylko współrzędne punktu, który świadomie dodasz.</p>
+<p>Do statystyk (pkt 4) <strong>nie trafiają Twoje współrzędne</strong>. W parku narodowym lub jego 5-kilometrowym buforze trafia tam <strong>nazwa parku</strong>, wyliczona na urządzeniu.</p>
+<p>Kafle mapy pobieramy z naszego serwera (<code>tiles.hycmap.com</code>, Cloudflare R2), po pierwszym ustaleniu pozycji także w tle wokół niej. Serwer dostaje adres IP i numery kafli, więc <strong>z ruchu wynika przybliżony rejon, w którym korzystasz z mapy</strong>. Nie łączymy go z kontem.</p>
+<h3>2.4. Dane techniczne i diagnostyczne</h3>
+<p>Statystyki i raporty o awariach zbierają Firebase Analytics, Firebase Crashlytics i <strong>PostHog</strong> (chmura w Unii Europejskiej). Przypisują je do <strong>losowych identyfikatorów instalacji</strong> zapisanych na urządzeniu, więc są to dane pseudonimowe. Obejmują model urządzenia, wersję systemu i Aplikacji, język oraz kraj, region i miasto ustalane z adresu IP, a raport o awarii także opis błędu. Na iOS PostHog może wysłać położenie na ekranie wielokrotnego dotknięcia tego samego miejsca i nazwę ekranu. Te dane nie zawierają imienia, e-maila ani współrzędnych i nie służą do reklam.</p>
+<p>W wersji Aplikacji z ekranem zgody zbieramy je <strong>wyłącznie za Twoją zgodą</strong>, o którą pytamy na tym ekranie. Zgoda dotyczy danych, które te narzędzia zbierają w Aplikacji. Bez odpowiedzi i po odmowie nic nie zbierają. Zgodę dasz i wycofasz przełącznikiem <strong>Statystyki i raporty o awariach</strong> w Menu → Ustawienia (w starszych wersjach Aplikacji w Menu → O aplikacji); Crashlytics przestaje zbierać od następnego uruchomienia. W starszych wersjach bez ekranu zgody statystyki są włączone od pierwszego uruchomienia (prawnie uzasadniony interes), a wyłącza je przełącznik <strong>Anonimowe statystyki</strong> w Menu → O aplikacji.</p>
+<p><strong>Firebase Remote Config i Installations</strong> pobierają ustawienia Aplikacji i wysyłają przy tym identyfikator instalacji oraz podstawowe dane o urządzeniu. <strong>App Check</strong> potwierdza, że żądania do Firebase pochodzą z prawdziwej instalacji (token z Google Play Integrity albo Apple App Attest / DeviceCheck), bez Twojej tożsamości i lokalizacji. Te trzy działają bez zgody na statystyki.</p>
+<p>Usługi sieciowe odbierają <strong>adres IP</strong> i metadane połączenia. Gdy system nie potwierdza połączenia z siecią, Aplikacja sprawdza je zapytaniem do <code>api.mapy.com</code> (Seznam.cz), bez współrzędnych i danych konta.</p>
+<h3>2.5. Powiadomienia</h3>
+<p><strong>Lista w Aplikacji.</strong> Serwer tworzy wpisy o reakcjach na Twoje punkty, komentarze i obserwowane punkty oraz o decyzjach moderatora. Wpis widzisz tylko Ty. Zawiera rodzaj zdarzenia, punkt, czas, nazwy najwyżej dwóch osób i początek komentarza (do 140 znaków); wpis o decyzji nie zawiera nazw innych osób ani ocenianej treści (przy usuniętym punkcie ma jego publiczną nazwę). Dzwoneczek włącza się sam przy punkcie, który dodałeś, do którego dodałeś pierwszy opis albo w którym przyjęliśmy Twoją zmianę, i możesz go wyłączyć.</p>
+<p><strong>Powiadomienia na telefonie.</strong> Token instalacji pobieramy od Google (Firebase Cloud Messaging) i zapisujemy przy koncie tylko, gdy powiadomienia są dozwolone w telefonie i włączone w Aplikacji (na Androidzie 12 i starszym są domyślnie włączone, bez pytania systemu). Treść (nazwa punktu, nazwy do dwóch osób, początek komentarza do 100 znaków albo zdanie o decyzji) może być widoczna na ekranie blokady. Dostarcza ją Google, a na iPhone'y także Apple. Powiadomienia wyłączysz w Menu → Ustawienia (w starszych wersjach Aplikacji w Ustawieniach powiadomień) albo w telefonie.</p>
+<h3>2.6. Polubienia, obserwowanie i zapisywanie punktów</h3>
+<p>Zapisujemy je przy Twoim koncie z datą, a przy zapisanym punkcie także z jego nazwą, rodzajem i położeniem. Tę listę widzisz tylko Ty, publiczne są same liczby. Autor punktu i autor jego pierwszego opisu widzą przez 90 dni Twoją nazwę, gdy polubisz punkt albo zaczniesz go obserwować, a autor komentarza, gdy go polubisz. Zapisanie punktu zgłaszamy bez nazwy. Po cofnięciu wycofujemy wpis z cudzej skrzynki.</p>
+<h3>2.7. Propozycje zmian punktów i kolejność zdjęć</h3>
+<p>Propozycję zapisujemy z identyfikatorem i nazwą Twojego konta, treścią zmian, stanem punktu i datą. Sprawdza ją moderator (człowiek); do jego decyzji możesz ją wycofać. O wyniku piszemy na e-mail konta. Kolejność zdjęć ustawioną w karcie punktu zapisujemy publicznie, bez powiązania z kontem.</p>
+<h3>2.8. Właściciele i prowadzący obiekty na mapie</h3>
+<p>Ten punkt jest dla osób, które prowadzą obiekt pokazany na mapie, także jako jednoosobową działalność i bez konta w Aplikacji (informacja z art. 14 RODO). Administratorem jest Operator (pkt 1).</p>
+<ul>
+  <li><strong>Jakie dane:</strong> nazwa, rodzaj, położenie, numer telefonu i opis obiektu. Są danymi osobowymi, gdy dotyczą konkretnej osoby, np. prywatny numer albo nazwisko w nazwie.</li>
+  <li><strong>Skąd:</strong> ze źródeł publicznie dostępnych, m.in. stron obiektów, gmin, instytucji i organizacji, rejestrów publicznych, katalogów, portali i otwartych zbiorów (OpenStreetMap, Wikidata, Overture Maps, Foursquare i innych), od użytkowników Aplikacji i z naszych sprawdzeń. Na żądanie podamy, co wiemy o źródle.</li>
+  <li><strong>Po co i na jakiej podstawie:</strong> żeby użytkownik znalazł obiekt i mógł się z nim skontaktować; prawnie uzasadniony interes nasz i użytkowników (art. 6 ust. 1 lit. f RODO).</li>
+  <li><strong>Kto widzi:</strong> każdy, kto korzysta z Aplikacji; baza punktów, odbiorcy i przekazywanie poza EOG: pkt 2.2, 5 i 6.</li>
+  <li><strong>Jak długo:</strong> dopóki obiekt jest na mapie, chyba że wcześniej uwzględnimy Twój sprzeciw albo żądanie usunięcia.</li>
+  <li><strong>Twoje prawa:</strong> dostęp, poprawienie, usunięcie, ograniczenie i sprzeciw. Napisz na adres z pkt 11 i podaj nazwę obiektu; odpowiemy w ciągu miesiąca. Na kopie pobrane wcześniej nie mamy wpływu. Możesz złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych. Nie podejmujemy wobec Ciebie decyzji zautomatyzowanych.</li>
+</ul>
+<h2>3. Moderacja treści</h2>
+<p>Opisy, nazwy punktów i komentarze sprawdza nasz <strong>automatyczny filtr słów i wzorców</strong>; nie przekazujemy ich zewnętrznym modelom ani usługom moderacyjnym. Filtr może ukryć treść albo skierować ją do moderatora (człowieka), a przy seryjnym spamie zablokować konto. Reguły opisuje Regulamin pkt 5. Zdjęć nie analizujemy automatycznie. Od ukrycia treści i blokady możesz się odwołać na adres z pkt 11; rozpatrzy to człowiek, a powód podamy na Twoją prośbę.</p>
+<p>Każdą decyzję filtra i moderatora zapisujemy w rejestrze moderacyjnym z kopią ocenianego opisu lub komentarza. Kopia zostaje także po usunięciu treści, a po usunięciu konta usuwamy z niej powiązanie z Tobą.</p>
+<h2>4. Cele i podstawy prawne (RODO)</h2>
+<ul>
+  <li>konto i funkcje społecznościowe, w tym lista powiadomień, polubienia, zapisane punkty i propozycje zmian: wykonanie umowy (art. 6 ust. 1 lit. b),</li>
+  <li>powiadomienia na telefonie: zgoda w oknie systemowym (art. 6 ust. 1 lit. a), a na Androidzie 12 i starszym wykonanie umowy (art. 6 ust. 1 lit. b),</li>
+  <li>trasa i najbliższy punkt: wykonanie usługi na Twoje żądanie (art. 6 ust. 1 lit. b),</li>
+  <li>statystyki i raporty o awariach, żeby poprawiać stabilność i funkcje Aplikacji: zgoda (art. 6 ust. 1 lit. a), a w starszych wersjach bez ekranu zgody prawnie uzasadniony interes (art. 6 ust. 1 lit. f),</li>
+  <li>zbiorcze statystyki o korzystaniu z Usługi, liczone po naszej stronie niezależnie od zgody na statystyki w Aplikacji: prawnie uzasadniony interes (art. 6 ust. 1 lit. f), czyli sprawdzanie, czy Usługa działa i jak rośnie jej użycie,</li>
+  <li>moderacja, obsługa zgłoszeń, działanie i bezpieczeństwo Usługi, statystyki strony i udostępnianie bazy punktów na licencji ODbL: prawnie uzasadniony interes (art. 6 ust. 1 lit. f),</li>
+  <li>dane o obiektach na mapie (pkt 2.8): prawnie uzasadniony interes (art. 6 ust. 1 lit. f),</li>
+  <li>obowiązki prawne: art. 6 ust. 1 lit. c.</li>
+</ul>
+<p>Wobec przetwarzania na podstawie prawnie uzasadnionego interesu możesz wnieść sprzeciw, pisząc na adres z pkt 11.</p>
+<p><strong>Nie sprzedajemy danych, nie przekazujemy ich sieciom reklamowym, nie wyświetlamy reklam, nie używamy identyfikatorów reklamowych i nie budujemy profili.</strong> Poza filtrem treści i blokadą za seryjny spam (pkt 3) nie podejmujemy wobec Ciebie decyzji wyłącznie zautomatyzowanych.</p>
+<p><strong>Podanie danych jest dobrowolne.</strong> Bez e-maila i nazwy nie założysz konta, a bez zgody na lokalizację Aplikacja nie wskaże najbliższego punktu. Bez zgody na powiadomienia i statystyki działa tak samo.</p>
+<h3>4.1. Zakres statystyk (Analytics)</h3>
+<p>Aplikacja wysyła zdarzenia (zasady w pkt 2.4) o:</p>
+<ul>
+  <li>wyszukaniu punktu, dotarciu do niego i przebiegu nawigacji (tryb, kategoria, czas, odległości, powód zakończenia, przybliżenie mapy, samouczek),</li>
+  <li>przycisku Hyc! i wyznaczaniu trasy (wynik, dystans, czas, przewyższenie, czasy etapów),</li>
+  <li>karcie punktu i funkcjach społecznościowych (wejście, zapis, polubienie, dzwoneczek, komentarz, tapnięcie numeru telefonu bez samego numeru, logowanie, propozycja zmiany bez treści),</li>
+  <li>powiadomieniach (zgoda, przełącznik, tapnięcia),</li>
+  <li>dodawaniu punktów, opisów i zdjęć (bez treści),</li>
+  <li>lokalizacji (zgoda, dokładność w metrach, bez współrzędnych) i wejściu do parku narodowego,</li>
+  <li>mapie (wybrane filtry, czas oglądania, błąd wczytania punktów),</li>
+  <li>otwarciu Aplikacji i czasie w niej, podpowiedzi o aktualizacji i przycisku wsparcia.</li>
+</ul>
+<p>Zdarzenia niosą m.in. identyfikator i źródło punktu oraz nazwę parku narodowego lub jego bufora, ale <strong>nie Twój identyfikator konta, e-mail, nazwę ani współrzędne</strong>. Firebase Analytics zbiera też zdarzenia automatyczne (np. pierwsze otwarcie, sesje, ekrany).</p>
+<h3>4.2. Statystyki strony gethyc.com (GoatCounter)</h3>
+<p>Na gethyc.com liczymy odsłony podstron oraz kliknięcia w przyciski pobrania Aplikacji i linki do grupy na Facebooku (GoatCounter, operator z Irlandii; dane na serwerach Hetzner w Finlandii i Niemczech, Hetzner działa jako podmiot przetwarzający). Bez ciasteczek, pamięci przeglądarki i odczytu właściwości urządzenia. Zapisujemy tylko adres podstrony i nazwę przycisku; adresu IP nie zapisujemy i nie łączymy odsłon w wizyty, widzimy wyłącznie zbiorcze liczby. Podstawa: art. 6 ust. 1 lit. f RODO (statystyka własnej strony). Sprzeciw zgłosisz mailem z pkt 11.</p>
+<h2>5. Odbiorcy danych</h2>
+<ul>
+  <li><strong>Google Firebase</strong> (Authentication, Cloud Firestore, Cloud Functions, Cloud Messaging, Analytics, Crashlytics, Remote Config, Installations, App Check): konto, baza, funkcje, powiadomienia i statystyki,</li>
+  <li><strong>PostHog</strong> (PostHog, Inc., chmura w Unii Europejskiej): statystyki,</li>
+  <li><strong>Seznam.cz a.s. (mapy.cz):</strong> sprawdzanie łączności, a w starszych wersjach Aplikacji obliczanie tras; przetwarza dane na warunkach swoich usług,</li>
+  <li><strong>netcup GmbH:</strong> serwer tras w Niemczech,</li>
+  <li><strong>Cloudflare, Inc.:</strong> kafle i zdjęcia (<code>tiles.hycmap.com</code>, <code>photos.hycmap.com</code>) oraz ruch do serwera tras,</li>
+  <li><strong>GitHub, Inc. (GitHub Pages):</strong> strona gethyc.com,</li>
+  <li><strong>GoatCounter:</strong> statystyki strony (pkt 4.2),</li>
+  <li><strong>Resend (Resend, Inc.):</strong> wiadomości e-mail (adres i treść),</li>
+  <li><strong>Google</strong> (Play Integrity) i <strong>Apple</strong> (App Attest / DeviceCheck): weryfikacja instalacji,</li>
+  <li><strong>Apple</strong> (Apple Push Notification service): powiadomienia na iPhone'y,</li>
+  <li><strong>Google</strong> i <strong>Apple:</strong> logowanie, według ich polityk prywatności.</li>
+</ul>
+<p>Firebase, PostHog, Cloudflare, Resend i netcup przetwarzają dane jako podmioty przetwarzające na podstawie umów powierzenia. Transmisja jest szyfrowana (TLS).</p>
+<h2>6. Przekazywanie poza EOG</h2>
+<p>Niektóre dane mogą trafiać do Stanów Zjednoczonych (Google Firebase oraz infrastruktura PostHog, Inc., Cloudflare, Inc., Resend, Inc. i GitHub, Inc.). Podstawą jest decyzja wykonawcza Komisji UE 2023/1795 (Data Privacy Framework, dla podmiotów certyfikowanych) oraz standardowe klauzule umowne (SCC). Kopię zabezpieczeń uzyskasz pod adresem z pkt 11.</p>
+<h2>7. Twoje prawa</h2>
+<p>Masz prawo dostępu do danych, sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia, sprzeciwu i wycofania zgody (bez wpływu na wcześniejsze przetwarzanie) oraz skargi do Prezesa Urzędu Ochrony Danych Osobowych (PUODO). Na żądanie odpowiadamy w ciągu miesiąca.</p>
+<p>Konto usuniesz w Aplikacji (Profil, Usuń konto); dane kasujemy w ciągu 30 dni. Zgodę na statystyki wycofasz przełącznikiem z pkt 2.4 albo mailem. Statystyk nie łączymy z kontem. Żebyśmy znaleźli dane Twojej instalacji w Firebase Analytics, podaj identyfikator z Menu → O aplikacji, a wyłączymy dla niej zbieranie. Danych w PostHog nie da się dziś odnaleźć po tym identyfikatorze.</p>
+<h2>8. Okres przechowywania</h2>
+<ul>
+  <li>dane konta: do usunięcia konta (kasowanie w ciągu 30 dni, kopie zapasowe do 7 dni dłużej),</li>
+  <li>treści: do ich usunięcia przez Ciebie lub moderację; opisy mogą zostać przy punkcie w formie zanonimizowanej (Regulamin pkt 4),</li>
+  <li>zdjęcia: zostają przy punkcie także po usunięciu konta, bez powiązania z Tobą; usuwasz je sam albo moderator na zgłoszenie. Zdjęcia z komentarzy znikają razem z komentarzem, a ich pliki usuwamy przy okresowym porządkowaniu,</li>
+  <li>rejestr moderacyjny: przez okres świadczenia usługi,</li>
+  <li>skrzynka powiadomień: 90 dni od ostatniego zdarzenia we wpisie, krócej, gdy zniknie treść, której dotyczy,</li>
+  <li>token powiadomień: do wyłączenia powiadomień, usunięcia konta albo zgłoszenia przez Google, że jest nieaktywny,</li>
+  <li>polubienia, zapisane i obserwowane punkty i wyciszenia: do ich cofnięcia, usunięcia punktu albo konta,</li>
+  <li>propozycje zmian punktów: do usunięcia konta albo punktu,</li>
+  <li>znaczniki dostarczonych powiadomień (bez identyfikatora konta) i licznik limitu propozycji (pod skrótem identyfikatora konta): bez terminu,</li>
+  <li>Firebase Analytics: nie dłużej niż 14 miesięcy; PostHog: do 12 miesięcy; Crashlytics: 90 dni,</li>
+  <li>statystyki strony (GoatCounter): wyłącznie zbiorcze liczby, bez danych o pojedynczych wizytach; w GoatCounter wszystkie dane statystyczne są usuwane po 365 dniach od odsłony.</li>
+</ul>
+<h2>9. Dzieci</h2>
+<p>Konto mogą założyć wyłącznie osoby, które ukończyły 16 lat. Aplikacja nie jest skierowana do dzieci. Mapa i nawigacja nie wymagają konta ani podawania danych osobowych.</p>
+<h2>10. Zmiany polityki</h2>
+<p>O istotnych zmianach poinformujemy w Aplikacji. Aktualna wersja jest zawsze pod tym adresem.</p>
+<h2>11. Kontakt</h2>
+<p>W sprawach prywatności: <strong>hyc.kontakt@gmail.com</strong>.</p>
+
+<footer>
+  Hyc! · Polityka prywatności · wersja 1.20 ·
+  Zob. <a href="eula.html">Regulamin</a> i <a href="warunki_bezpiecznego_korzystania.html">Warunki bezpiecznego korzystania</a>.
+</footer>
+</div>
+</body>
+</html>
